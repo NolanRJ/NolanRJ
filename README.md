@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## Who am I ?
+I'm Nolan, I've been programming for 6 years now, although I probably do not have the lvl of someone who learned programation 6 years ago.
 <!--
 **NolanRJ/NolanRJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
